@@ -78,7 +78,7 @@ Built by reverse-engineering ForexFactory's internal polling mechanism for a fas
 ![Realtime Feed](asset/foto2.png)
 
 ### Live Data Update Process
-![Live Video Demo](asset/video.mp4)
+[![Watch Live Demo](https://img.shields.io/badge/YouTube-Watch%20Video%20on%20Drive-red?style=for-the-badge&logo=googledrive)](https://drive.google.com/file/d/1dFjhVZdZHmpa9oZK0yY7AQZCrIlyfsh-/view?usp=sharing)
 
 > ✅ Running live — Captured trades auto-updating every 5 seconds on Visual Dashboard.
 
